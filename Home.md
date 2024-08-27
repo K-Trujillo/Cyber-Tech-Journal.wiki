@@ -1,3 +1,7 @@
 # Kristel's Tech Journal
+## Course Journal
+* [[NET-150]]
 
-## Course Journal for NET-150
+***
+
+# Topics
