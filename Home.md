@@ -1,7 +1,13 @@
 # Kristel's Tech Journal
-## Course Journal
-* [[NET-150-Week-One]]
-
 ***
+> This tech journal contains information and notes from various courses
 
-# Topics
+## Class Journals
+***
+> List of all courses
+* [[NET-150]]
+
+## General Topics
+***
+> List of general topics touched upon during each course
+* Networking
