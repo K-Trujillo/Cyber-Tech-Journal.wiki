@@ -4,8 +4,10 @@
 ## Class Journals
 > List of all courses
 * [[NET-150]]
+* [[SEC-110]]
 
 ***
 ## General Topics
 > List of general topics touched upon during each course
 * Networking
+* Security
