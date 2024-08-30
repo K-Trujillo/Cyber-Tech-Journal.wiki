@@ -1,6 +1,6 @@
 # Class Lab 1-1
 ## Lab Description:
-In this lab, we tested the ipconfig, ipconfig/all, ping, tracert, and nslookup command line commands in the Windows VM.
+In this lab, we tested the `ipconfig`, `ipconfig/all`, `ping`, `tracert`, and `nslookup` command line commands in the Windows VM.
 
 ## Useful Commands:
 * `ipconfig`: Returns the IP configuration of a network, includes IPv4 addresses, Subnet Masks, and Default Gateways.
