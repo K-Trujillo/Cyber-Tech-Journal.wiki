@@ -7,4 +7,4 @@
 
 ## 8/29/24
 OSI Model
-* [[Class Lab 1-1]]
+* [Class Lab 1-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Class-Lab-1%E2%80%901)
