@@ -81,7 +81,7 @@ what resources they accessed, and when they disconnected from the network.
 
 ### Impact of Attacks:
 * Data loss
-* Data exfiltration -  high network usuage
+* Data exfiltration -  high network usage
 * Data breach
 * Identity Theft
 
