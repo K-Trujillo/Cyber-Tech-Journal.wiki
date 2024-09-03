@@ -1,0 +1,25 @@
+# Class Lab 2-1
+## Lab Description:
+In this lab, we began using ``cisco packet tracer`` in order to learn to cable different networks together.
+
+## Useful Commands:
+* ``Ctrl``: In the interface, pressing ``Ctrl`` while clicking one the options on the bottom left corner allows for connecting and adding devices without having to re-click again.
+* ``Esc``: In the interface, after pressing ``Ctrl``, pressing ``Esc`` allows the user to clear whatever option their chose.
+
+## Issues Encountered:
+No technical issues encountered during the lab.
+
+## Lab Part 1 & 2
+### Things to consider:
+How do you deploy workstations and devices in Packet Tracer?
+* To deploy workstations and devices in Packet Tracer, at the bottom left are various icons and sub-icon images. Hovering over these icons gives the names of the device or workstation. The two main ones used were Network Devices and End Devices. Upon clicking the main devices, the bottom section of icons gives a more specific device to use. For Network Devices, the main option used in the lab was the ``switches`` device. For the End Devices, the subsection mainly used was the ``End Device``, and the section right of the main networks give more options of devices to choose. In the lab, we used the ``PC`` device. When clicked on the desired network or device, simply dragging it into the workspace will deploy it for use.
+
+How do you connect these devices with cables?
+* In the same left corner where the main icons are, [to finish]
+
+How do you access the command-line terminal on a Packet Tracer PC?
+* [To finish]
+
+***
+
+## Screenshots
