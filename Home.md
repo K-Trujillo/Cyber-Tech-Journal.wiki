@@ -3,8 +3,8 @@
 
 ## Class Journals
 > List of all courses
-* [[NET-150]]
 * [[SEC-110]]
+* [[NET-150]]
 
 ***
 ## General Topics
