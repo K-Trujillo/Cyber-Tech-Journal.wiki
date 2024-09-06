@@ -4,4 +4,4 @@ Notes
 * Temp
 
 Lab
-* [[Class Lab 2-1]]
+* [Class Lab 2-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Class-Lab-2%E2%80%901)
