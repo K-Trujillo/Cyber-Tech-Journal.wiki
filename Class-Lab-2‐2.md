@@ -1,4 +1,4 @@
-# Class Lab 2-1
+# Class Lab 2-2
 ## Lab Description:
 In this class, we began to use Wireshark observe and capture requests to view MAC addresses.
 
