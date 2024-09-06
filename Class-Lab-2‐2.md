@@ -13,11 +13,11 @@ During the lab, the main issue I encountered was being able to read Wireshark pr
 ## Lab Part 1 & 2
 ### Things to consider:
 What is a MAC address and what are its components?
-* A MAC address...
+* A MAC address...\
 How to get a MAC address.
-* You get...
+* You get...\
 What is Wireshark and how to use it. 
-* Temp..
+* Temp..\
 How to find a protocol in Wireshark.
 * Temp... [Temp is just a placeholder for information that will be added imminently]
 
