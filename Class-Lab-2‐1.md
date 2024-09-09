@@ -21,13 +21,3 @@ How do you access the command-line terminal on a Packet Tracer PC?
 * To access command-line terminal on a Packet Tracer PC, you must click on the PC in the workspace. Clicking on the PC should bring up a settings interface, which has many options. At the top of the interface, click on ``Desktop``, which should bring you to a simulated desktop on that PC. From the options that appear, a ``command line`` button should be present, and clicking on that will bring the user to the command line for scripting.
 
 ***
-
-## Screenshots
-
-Part 1:
-![lab_part_1](https://github.com/user-attachments/assets/064c55cb-4ff1-4108-8519-02c834df24db)
-
-
-Part 2:
-
-![lab_part_2](https://github.com/user-attachments/assets/108a04b4-9a9d-4a4c-8007-3b1516fa6bb3)
