@@ -25,27 +25,3 @@ How to find a protocol in Wireshark.
 * After securing a snapshot of the traffic intercepted, the user can search for both the ICMP Ping Request and Reply responses. These two will allow the user to view the protocols and attached information about those packets in the drop-down menu provided by Wireshark. The menu is at the bottom of the screen, and it contains the Ethernet II, Internet Protocol and Internet Control Message protocols. Clicking on any of these options can give users more detailed information (such as the MAC address in this case) that the protocols contain.
 
 ***
-
-## Screenshots
-
-Part 1:
-
-* Record of the IP address of the default gateway
-![lab_part_1](https://github.com/user-attachments/assets/e4bc6c58-b927-426f-b2be-77010f2746a5)
-
-* ICMP Ping Request Packet
-![lab_part_2](https://github.com/user-attachments/assets/80a388c8-86dd-4dc0-838f-5aa88013baa7)
-
-* ICMP Ping Reply Packet
-![lab_part_3](https://github.com/user-attachments/assets/68ad6d07-e4a8-4536-ad06-bc7cfefb32b6)
-
-Part 2:
-* IPv4 of Website to ping
-
-![lab_part_4](https://github.com/user-attachments/assets/207a7a92-31f7-4b6a-b465-dad285e4bfa7)
-
-* ICMP Request Packet
-![lab_part_5](https://github.com/user-attachments/assets/52f079fc-922a-43c2-8b78-e021558c176d)
-
-* ICMP Reply Packet
-![lab_part_6](https://github.com/user-attachments/assets/0233a96f-8470-45a9-9a21-e4226346b8ce)
