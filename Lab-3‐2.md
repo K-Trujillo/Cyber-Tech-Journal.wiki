@@ -13,6 +13,6 @@ No technical issues encountered during the lab. No issues in Wireshark or faulty
 ## Lab Questions
 ### Things to Consider
 Make sure you understand ARP
-* Address Resolution Protocol broadcasts to all F's in a MAC address. However, repeatedly broadcasting the IP is inefficient, so instead the recently resolved MAC addresses from the IP are stored in a cache by the OS. You can also view the broadcast in APR broadcast in transit using tools such as Wireshark to see before it is cached.
+* Address Resolution Protocol broadcasts to all F's in a MAC address. However, repeatedly broadcasting the IP is inefficient, so instead the recently resolved MAC addresses from the IP are stored in a cache by the OS. You can also view the broadcast with the ARP packets in transit using tools such as Wireshark to see before it is cached.
 
 ***
