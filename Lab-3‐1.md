@@ -1,4 +1,4 @@
-# Class Lab 2-1
+# Class Lab 3-1
 ## Lab Description:
 In this lab, we began using Wireshark to track and capture ARP packets in transit
 
