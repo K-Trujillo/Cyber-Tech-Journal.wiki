@@ -2,3 +2,28 @@
 * **[Home](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki)**
 * **[SEC-110](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SEC-110)**
 * **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)**
+    <details> <summary>Week One</summary>
+      <ul>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Class-Lab-1%E2%80%901">Lab 1-1</a>
+      </ul>
+      </details>
+    <details> <summary>Week Two</summary>
+      <ul>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Class-Lab-2%E2%80%901">Lab 2-1</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Class-Lab-2%E2%80%902">Lab 2-2</a>
+      </ul>
+      </details>
+    <details> <summary>Week Three</summary>
+      <ul>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%901">Lab 3-1</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%902">Lab 3-2</a>
+      </ul>
+      </details>
+    <details> <summary>Week Four</summary>
+      <ul>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-4%E2%80%901">Lab 4-1</a>
+      <br>
+      </ul>
+      </details>
