@@ -35,5 +35,7 @@
       <br>
       <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-4%E2%80%902">Lab 4-2</a>
       <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-4%E2%80%903">Lab 4-3</a>
+      <br>
       </ul>
       </details>
