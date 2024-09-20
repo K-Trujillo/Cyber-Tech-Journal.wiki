@@ -3,4 +3,6 @@
 Notes:
 
 Lab:
-* [[Lab 4-1]]
+* [Lab 4-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-4%E2%80%901)
+* [[Lab 4-2]]
+* [[Lab 4-3]]
