@@ -39,3 +39,9 @@
       <br>
       </ul>
       </details>
+    <details> <summary>Week Five</summary>
+      <ul>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Five">Week Five</a>
+      <br>
+      </ul>
+      </details>
