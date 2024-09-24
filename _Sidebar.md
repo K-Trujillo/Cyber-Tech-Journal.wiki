@@ -43,5 +43,7 @@
       <ol type="I">
       <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Five">Week Five</a>
       <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-5%E2%80%901">Lab 5-1</a>
+      <br>
       </ol>
       </details>
