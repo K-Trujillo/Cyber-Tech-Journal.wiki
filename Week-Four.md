@@ -1,6 +1,7 @@
 # Week Four
 ## 9/17/24
 Notes:
+
 Routing and Routing Protocols
 * Routers are devices that transfer packets between different networks
 * IP network uses the NET ID portion of the IP address to identify the specific network
