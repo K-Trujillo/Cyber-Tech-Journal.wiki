@@ -78,4 +78,6 @@ ARP and Broadcast Domains
 
 ## 9/13/24
 
+* No notes, only Lab 3-2
+
 * [Lab 3-2](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%902)
