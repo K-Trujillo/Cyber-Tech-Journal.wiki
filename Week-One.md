@@ -8,6 +8,7 @@
 
 ## 8/29/24
 OSI Model
+
 * Open Systems Interconnection OSI is a network protocol framework that uses 7 layers
 * The 7 layers define the different stages that data must go through to travel from one device to another over a network
    1. Physical
@@ -19,6 +20,7 @@ OSI Model
    7. Application
    * "**P**eople **Do**n't **N**eed **T**hose **S**tupid **P**ackets **A**nyways"
 OSI Model - Letter Analogy
+
 * Application (Layer 7)
    * Network: The data that the computer is sending/receiving
    * Letter: The body of the letter
@@ -41,11 +43,13 @@ OSI Model - Letter Analogy
    * Network: Physically send the bits over media
    * Letter: What service to use
 Why OSI Matters
+
 * Gives a visual description of what is going on with a particular networking system
 * Helps narrow down problems
 * Computer programming
 * Tech vendors selling new products
 OSI & Network Protocols
+
 * You will cover OSI and relevant protocols in depth in NET-215
 * Why use a layered model?
 * One universal "protocol" for al data transmissions is inefficient
@@ -55,12 +59,14 @@ OSI & Network Protocols
    * Both protocol designers and implementers manage the complexity
    * To concentrate on one aspect of communication at a given time
 Benefits of OSI Model
+
 * Using a layer model:
   * Assists in protocol design, because protocols that operate at a specific layer have defined information that they act upon and a defined interface to the layers above and below.
    * Fosters competition because products from different vendors can work together.
    * Prevents technology or capability changes in one layer from affecting other layers above and below.
    * Provides a common language to describe networking functions and capabilities.
 OSI & "Packets"
+
 * When we consider OSI and modern networking:
 * Protocol information is appended or prepended to the data we send
 * Devices inspect, and may change, the relevant "header" for that protocol/layer
