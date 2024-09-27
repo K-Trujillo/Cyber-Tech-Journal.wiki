@@ -74,10 +74,12 @@ ARP and Broadcast Domains
 * On a modern network, ARP and other broadcasts will cause problems with more than a few thousand hosts
 * One of the reasons we create different networks
 
+### Labs
 * [Lab 3-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%901)
 
 ## 9/13/24
 
 * No notes, only Lab 3-2
 
+### Labs
 * [Lab 3-2](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%902)
