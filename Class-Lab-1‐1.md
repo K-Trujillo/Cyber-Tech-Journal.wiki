@@ -39,21 +39,3 @@ DNS/Nslookup (Domain Name Service)
 * Champlain: 2 IPv6, 1 IPv4
 
 ***
-## Screenshots
-Ipconfig:
-![ipconfig](https://github.com/user-attachments/assets/8e22bca5-f6c0-4e35-9cc5-4eabaa443436)
-
-Ipconfig/all:
-![ipconfig_all](https://github.com/user-attachments/assets/4d672795-2552-41c8-9aec-5194a5ec4350)
-
-Ping Gateway:
-![ping_gateway](https://github.com/user-attachments/assets/bb7841f2-ac27-4351-acf3-ecc0c10ea0be)
-
-Ping Google:
-![ping_google](https://github.com/user-attachments/assets/80908be9-67d7-4457-87fd-d8f71212f7ff)
-
-Tracert Google:
-![tracert_google](https://github.com/user-attachments/assets/4467ff67-5b1d-4a3a-8b0d-ac809f295ad0)
-
-DNS Lookup/nslookup:
-![nslookup](https://github.com/user-attachments/assets/dc3860c1-5ab9-4301-875e-1b1e40dffabf)
