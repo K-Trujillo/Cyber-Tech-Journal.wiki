@@ -13,6 +13,6 @@ During the lab, I encountered issues trying to ping the PING ME PC from the HELL
 ## Lab Questions
 ### Things to consider:
 How did you connect to a router?
-* To connect to a router using an end device, you need to use a copper cross-over wire. For devices such as switches and sniffers, you connect them to a wire using a copper straight-through wire.
+* To connect to a router using an end device, you need to use a copper cross-over wire. For devices such as switches and sniffers, you connect them to a wire using a copper straight-through wire. As well in the router, you must assign the IPv4 and the subnet masks of each of the Fast Ethernet ports. In the IPv4 address box in the configuration file, you must enter the default gateways of each of the devices that are connected to that port. This allows for other networks connected to the router to ping any devices that are connected to that router.
 
 ***
