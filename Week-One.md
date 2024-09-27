@@ -19,6 +19,7 @@ OSI Model
    6. Presentation
    7. Application
    * "**P**eople **Do**n't **N**eed **T**hose **S**tupid **P**ackets **A**nyways"
+
 OSI Model - Letter Analogy
 
 * Application (Layer 7)
@@ -42,12 +43,14 @@ OSI Model - Letter Analogy
 * Physical (Layer 1)
    * Network: Physically send the bits over media
    * Letter: What service to use
+
 Why OSI Matters
 
 * Gives a visual description of what is going on with a particular networking system
 * Helps narrow down problems
 * Computer programming
 * Tech vendors selling new products
+
 OSI & Network Protocols
 
 * You will cover OSI and relevant protocols in depth in NET-215
@@ -58,6 +61,7 @@ OSI & Network Protocols
 * Dividing protocols into layers helps:
    * Both protocol designers and implementers manage the complexity
    * To concentrate on one aspect of communication at a given time
+
 Benefits of OSI Model
 
 * Using a layer model:
@@ -65,6 +69,7 @@ Benefits of OSI Model
    * Fosters competition because products from different vendors can work together.
    * Prevents technology or capability changes in one layer from affecting other layers above and below.
    * Provides a common language to describe networking functions and capabilities.
+
 OSI & "Packets"
 
 * When we consider OSI and modern networking:
