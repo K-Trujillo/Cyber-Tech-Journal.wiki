@@ -12,24 +12,32 @@ Notes:
    * 95% 2 days late
       * 75% - That is worth it
       * 45% five days late - Not worth it
+
 LANs and ARP
+
 * A LAN allows connections of devices on the same local network
    * LANs can only communicate “NIC-to-NIC”
    * NICs will only pay attention to packets with it’s own MAC addresses as the Destination MAC
    * OR - Layer 2 Broadcasts with all FF’s in the Destination MAC
    * NIC - Network Interface Card
+
 LAN-HUBs
+
 * LANs have evolved from using a linear bus and then to a Star bus
 * Hubs are “dumb” Layer 1 devices
    * They do not inspect any packet addresses -  just send all packets out all ports
    * NICs will accept or Discard based on the MAC address
    * Very rarely used in modern networking - Hubs are "dumb"
+
 LAN Devices-Switches
+
 * Most modern LANs use a switched star topology
 * In these networks switches connect devices
 * Switched are Layer 2 devices and inspect packets for MAC addresses
 * Keep track track of which MAC addresses are are connected to which physical ports
+
 Switch Lookup Tables
+
 * Switches store MAC addresses and Port information in a table
 * Different names for table
    * CAM Table
@@ -38,11 +46,15 @@ Switch Lookup Tables
 * In diagram
    * C sending to A
    * Switch knows to just send to Port 2
+
 How Do switches build tables
+
 * Learn addresses by watching packets
 * When switch is first turned on, it acts like a hub until the table is built
 * When a switch doesn’t know a MAC address, it will “flood” out all ports similar to a hub
+
 Hubs v. Switches
+
 * Ethernet Hubs
    * Almost obsolete
    * Layer 1 device - examine only the bits
@@ -54,12 +66,16 @@ Hubs v. Switches
    * Flood - Ethernet broadcasts and unknown unicasts
    * Unknown unicast is when the Destination MAC address is not the switches MAC address table
    * Full-Duplex interfaces - can both send and receive at the same time
+
 ARP
+
 * Address Resolution Protocol
 * ARP sends a broadcast to all F’s in the MAC address
 * ARP and IP analogy
    * Asks all homes in the zip which one is the street
+
 ARP Cache
+
 * It would be inefficient to ARP broadcast for the same IP over and over
 * OS use ARP cache to store the MAC address of recently resolved IP addresses
 * Arp command will show info on the cache
@@ -70,7 +86,9 @@ ARP Cache
    * SO even if the packet is intended for Google the destination for MAC will always be the next NIC
    * As a packet crosses networks, the Later 3 Header (IP) stays the same BUT
    * The Layer 2 Header MAC is re-written as the crosses each router
+
 ARP and Broadcast Domains
+
 * On a modern network, ARP and other broadcasts will cause problems with more than a few thousand hosts
 * One of the reasons we create different networks
 
