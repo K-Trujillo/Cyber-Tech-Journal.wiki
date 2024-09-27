@@ -3,16 +3,21 @@
 **Notes:**
 
 Routing and Routing Protocols
+
 * Routers are devices that transfer packets between different networks
   * IP network uses the NET ID portion of the IP address to identify the specific network
 * Having no routers would be like having no Post Offices
   * There would only be 1 zip code for the entire network
   * All systems would be in the same broadcast domain
   * So, broadcast protocols like ARP would go to all systems
+
 Why?
+
 * Routers inspect the Layer 3 header of packets
 * Makes decisions based on the IP network address information in the packet
+
 Switching & Routing Tables
+
 * Switching is Layer 2
   * Look at Layer 2 headers and monitor MAC addresses
   * Switches keep track of MAC addresses and the ports they are on
@@ -21,7 +26,9 @@ Switching & Routing Tables
   * Build table of Network IDs and the IP of the next router in that direction
   * Inspects packets for NETID of IP Address and forwards to next router on the way
   * DOES NOT NEED TO KNOW THE WHOLE PATH - JUST THE NEXT ROUTER
+
 Routing Tables
+
 * At a minimum, router tables need to have:
   * Network Address: address of a network
   * Subnet Mask: The subnet mask for that network – so it knows how many bits are in the Net ID
@@ -34,7 +41,9 @@ Routing Tables
 * This is commonly used to send all Internet traffic to ISP
 * That way, routers on a network like Champlain only need to know the internal Champlain network addresses
 * All other networks can be sent to the ISP
+
 How Routing Tables are built
+
 * Direct Connection: 
   * Auto added
 * Static:
