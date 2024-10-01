@@ -47,3 +47,9 @@
       <br>
       </ol>
       </details>
+    <details> <summary>Week Six</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Six">Week Six</a>
+      <br>
+      </ol>
+      </details>
