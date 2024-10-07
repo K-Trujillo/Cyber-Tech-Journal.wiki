@@ -1,4 +1,4 @@
-# Class Lab 5-1
+# Class Lab 6-2
 ## Lab Description:
 In this lab, we used Packet Tracer to model classful subnetting on /27 networks.
 
