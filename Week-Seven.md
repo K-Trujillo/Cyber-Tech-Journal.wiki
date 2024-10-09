@@ -71,4 +71,4 @@ Subnet Design Example
          * Broadcast - 172.16.12.127
 
 ### Labs:
-- [[Lab 7-1]]
+- [Lab 7-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-7%E2%80%901)
