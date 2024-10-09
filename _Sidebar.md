@@ -55,3 +55,11 @@
       <br>
       </ol>
       </details>
+    <details> <summary>Week Seven</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Seven">Week Seven</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-7%E2%80%901">Lab 7-1</a>
+      <br>
+      </ol>
+      </details>
