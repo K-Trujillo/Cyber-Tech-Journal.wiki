@@ -3,9 +3,23 @@ Review notes for the midterm on 10-15-24
 
 ## Need To Know
 * 4 common LAN Topologies
+   * Star
+   * Mesh
+   * Tree
+   * Buss
 * Physical Address (aka MAC Address)
+   * 48 bits in length
 * Command to view IP configuration in Windows
+   * ``ipconfig`` & ``ipconfig/all``
 * OSI Model layers
+   * PDNTSPA (**P**eople **D**on't **N**eed **T**hose **S**tupid **P**ackets **A**nyways)
+   * Physical (Hubs)
+   * Datalink (Switches)
+   * Networking (Routers)
+   * Transport
+   * Session
+   * Presentation
+   * Application
 * Role of a "router"
 * Network Hub
 * Network Switch
