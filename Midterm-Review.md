@@ -75,7 +75,7 @@ Review notes for the midterm on 10-15-24
 
 ## Subnets
 * KNOW INCMREMENTS AND BINARY
-* 128-64-32-16-8-2-1 (Binary bits)
+* 128-64-32-16-8-4-2-1 (Binary bits)
    * ``AND`` must applied to where the subnet bits are (ex; 11100000, start at 111 and do ``AND`` to find the next increment for the network)
    * 192.168.[HERE].x
    * Increase by increment, ex: x.x.x64, 204.237.242.187/26
@@ -95,3 +95,9 @@ Review notes for the midterm on 10-15-24
 * Identify types of packets
 
 /21 is 255.255.248.0 w/ increment of x.x.8.x
+
+153.104.21.10/23
+/23 - 255.255.254.0 x.x.4.x
+254 = 1111111|0
+21 =  0001010|1
+20 =  00010100
