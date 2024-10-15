@@ -63,3 +63,9 @@
       <br>
       </ol>
       </details>
+   <details> <summary>Midterm Review</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Midterm-Review">Midterm Review</a>
+      <br>
+      </ol>
+      </details>
