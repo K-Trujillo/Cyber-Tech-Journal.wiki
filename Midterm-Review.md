@@ -21,9 +21,17 @@ Review notes for the midterm on 10-15-24
    * Presentation
    * Application
 * Role of a "router"
+   * Transfer packets between different networks
+   * Table of Network IDs and IP addresses
 * Network Hub
+   * Layer 1 devices
+   * Floods out ports to find the MAC address
 * Network Switch
+   * Layer 2 devices
+   * Works like a hub when first turned on; floods ports to find MACs
+   * Creates MAC address tables
 * Broadcast Domain
+   * Logical layer; 
 * Default Gateway
 * Purpose and function of ARP
 * IPv4 Addresses
