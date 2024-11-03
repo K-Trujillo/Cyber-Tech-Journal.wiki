@@ -1,12 +1,12 @@
 # Week One
 
-## 8/27/24
+## 8-27-24
 * Introduction to the course & networking
 * Created a tech journal through the Github repository wiki feature
 
 ***
 
-## 8/29/24
+## 8-29-24
 OSI Model
 
 * Open Systems Interconnection OSI is a network protocol framework that uses 7 layers
