@@ -1,5 +1,5 @@
 # Week Nine
-## 10/22/24
+## 10-22-24
 Notes:
 
 Final Project Outline
@@ -53,7 +53,7 @@ How Are Routing Tables Built
 Static Route Example
 * See slides for visual example
 
-## 10/25/24
+## 10-25-24
 Notes:
 
 * No notes recorded for that day
