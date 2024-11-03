@@ -1,5 +1,5 @@
 # Week Seven
-## 10/9/24
+## 10-9-24
 Notes:
 Announcements
 * Midterm next Tuesday
@@ -73,6 +73,6 @@ Subnet Design Example
 ### Labs:
 - [Lab 7-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-7%E2%80%901)
 
-## 10/9/24
+## 10-9-24
 Notes:
 * No new notes; preparing for midterm 10-15-2024
