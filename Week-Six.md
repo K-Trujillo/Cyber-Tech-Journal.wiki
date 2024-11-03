@@ -1,5 +1,5 @@
 # Week Six
-## 10/1/24
+## 10-1-24
 Notes:
 
 Quiz Review
@@ -76,7 +76,7 @@ Private and Reserved IP range
 - Class Activity 6-1
 - Lab 6-1 Subnetting Charts
 
-## 10/4/24
+## 10-4-24
 Notes:
 
 (Was not in class that day)
