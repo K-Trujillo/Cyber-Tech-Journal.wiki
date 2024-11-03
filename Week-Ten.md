@@ -7,3 +7,4 @@
 ## 10-31-24
 
 ### Labs:
+* Lab 10-2 [More RIP Routes]
