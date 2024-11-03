@@ -69,3 +69,23 @@
       <br>
       </ol>
       </details>
+    <details> <summary>Week Eight</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Eight">Week Eight</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Nine</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Nine">Week Nine</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Ten</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-Ten">Week Ten</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-10%E2%80%901">Lab 10-1</a>
+      <br>
+      </ol>
+      </details>
