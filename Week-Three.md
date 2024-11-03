@@ -1,5 +1,5 @@
 # Week Three
-## 9/10/24
+## 9-10-24
 Notes:
 
 * No lab in tech journals (questions, images, etc.)
@@ -95,7 +95,7 @@ ARP and Broadcast Domains
 ### Labs
 * [Lab 3-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-3%E2%80%901)
 
-## 9/13/24
+## 9-13-24
 
 * No notes, only Lab 3-2
 
