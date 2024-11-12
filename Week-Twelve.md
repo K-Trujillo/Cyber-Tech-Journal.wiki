@@ -10,4 +10,4 @@ Notes:
 Notes:
 
 ### Labs
-* [[Lab 12-1]]
+* [Lab 12-1](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-12-1)
