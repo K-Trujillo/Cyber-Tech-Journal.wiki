@@ -1,8 +1,7 @@
 ## Navigation
 * **[Home](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki)**
 * **[SEC-110](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SEC-110)**
-* **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)**
-<details> <summary>NET-150</summary>
+* **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)** <details> <summary>NET-150</summary>
     <details> <summary>Week One</summary>
       <ol type="I">
       <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-One">Week One</a>
