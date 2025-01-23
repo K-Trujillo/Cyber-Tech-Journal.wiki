@@ -2,7 +2,7 @@
 ## Lab Description:
 In this lab, we set up the workstation environment for Windows in vSphere vCenter.
 
-## Instructions:
+## Sets To Produce:
 
 ## Useful Commands:
 
