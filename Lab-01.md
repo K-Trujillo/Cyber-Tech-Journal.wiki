@@ -2,9 +2,7 @@
 ## Lab Description:
 In this lab, we set up the workstation environment for Windows in vSphere vCenter.
 
-## Sets To Produce:
-
 ## Useful Commands:
 
 ## Issues Encountered:
-Email Cyber-admin, CC prof for VM reset if problem persists. Cannot load up VM as Windows encounters an error during startup that prompts the user to restart. Loading is slow, and has crashed twice as of writing.
+At the start of the lab, the workstation VM would not load. Afterwards, I was completely locked out of all the VMs available on vSphere. I was able to gain access again and encountered another issue regarding setting up
