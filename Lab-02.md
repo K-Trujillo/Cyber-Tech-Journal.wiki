@@ -1,4 +1,4 @@
-# Lab 01
+# Lab 02
 ## Lab Description:
 In this lab, we created a DNS server, added roles, and added the workstation to the new domain created.
 
