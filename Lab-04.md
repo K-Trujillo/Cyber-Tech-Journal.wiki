@@ -24,6 +24,11 @@ In this lab, we used the DHCP configurations from the last lab to have wks01 use
 
 ## A Little More On DHCP
 Upon inspecting the DHCP packets, upon running `ipconfig /release` and `ipconfig /renew`, there are 5 packets each with their own information attached to them and what they do: `Release`, `Discover`, `Offer`, `Request`, and `ACK`.
+* `Release`:
+* `Discover`:
+* `Offer`:
+* `Request`:
+* `ACK`:
 
 
 ## Issues Encountered:
