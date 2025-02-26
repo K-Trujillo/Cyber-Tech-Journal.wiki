@@ -4,9 +4,25 @@ In this assignment, we set up users, groups and permissions through the Linux UI
 
 ## Useful Commands:
 
-* `useradd`: 
-* `passwd`:
-* 
+* `sudo -i`: Elevates user to root
+* `clear`: Clears screen
+* `useradd`: Adds a new user
+* `passwd`: Adds a password for the new user
+* `ls [directory]`: Shows the contents of a directory, usually other directories nested in them
+* `ls -ld [directory]`: More specified, shows permissions for that directory and what group they are in
+* `ls -l [directory]`: More specified, shows permissions for directories and files and what group those items are in
+* `groupadd`: Adds a group
+* `usermod --aG [group name] [user name]`: Adds a user to a specified group
+
+## Useful Tips:
+Adding permissions follows user-group-other
+Each permission (read, write, execute) is in decimal notation, with 100 being read, 010 being write, and execute being 001.
+
+`r`: 100 (4)
+`w`: 010 (2)
+`e`: 001 (1)
+
+The numbers, when added, can also list what permissions can be given to any of the options. As an example, running `chmod 700` gives the owner of that item access to read, write and execute, but prevents users in the same group and from others groups from accessing it.
 
 
 ## Issues Encountered:
