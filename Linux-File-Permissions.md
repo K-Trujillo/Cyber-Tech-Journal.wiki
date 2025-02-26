@@ -39,3 +39,4 @@ The numbers, when added, can also list what permissions can be given to any of t
 
 
 ## Issues Encountered:
+No issues were encountered during the setup of the assignment.
