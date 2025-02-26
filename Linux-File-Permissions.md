@@ -13,6 +13,15 @@ In this assignment, we set up users, groups and permissions through the Linux UI
 * `ls -l [directory]`: More specified, shows permissions for directories and files and what group those items are in
 * `groupadd`: Adds a group
 * `usermod --aG [group name] [user name]`: Adds a user to a specified group
+* `mkdir`: Creates a directory
+* `rm`: Removes a directory or file
+* `su - [user]`: Access a user's account
+* `pwd`: View your home directory
+* `echo [input] > [file name]`: Redirects input into a new or specified file
+* `cat`: Displays content of a file or directory
+* `exist`: Exits out of an account or the console itself
+* `chgrp [group name] [directory or file within]`: Changes the group for the specified directory or file within that directory
+* `chmod [g,u,o](+/-)[r,w,e]`: Edits permissions for either a group, user or other. `+` adds permissions while `-` removes them.
 
 ## Useful Tips:
 Adding permissions follows user-group-other
