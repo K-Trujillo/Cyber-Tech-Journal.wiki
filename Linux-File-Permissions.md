@@ -32,8 +32,11 @@ Adding permissions follows owner-group-other in 4 bits.
 Each permission (read, write, execute) is in octal notation, with 100 being read, 010 being write, and execute being 001.
 
 `r`: 100 (4)
+
 `w`: 010 (2)
+
 `e`: 001 (1)
+
 
 The numbers, when added, can also list what permissions can be given to any of the options. As an example, running `chmod 700` gives the owner of that item access to read, write and execute, but prevents users in the same group and from others groups from accessing it. Can also be expressed as `chmod u+rwx,g-rwx,o-rwx`.
 
