@@ -1,6 +1,6 @@
 # Linux File Permissions
 ## Lab Description:
-In this lab, we used the DHCP configurations from the last lab to have wks01 use DHCP IP settings instead of manually setting the IP.
+In this assignment, we set up users, groups and permissions through the Linux UI console.
 
 ## Useful Commands:
 
