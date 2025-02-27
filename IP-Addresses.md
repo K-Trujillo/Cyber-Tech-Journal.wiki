@@ -2,7 +2,7 @@
 
 ## List of all IPs used from labs 1-5:
 * `Upstream`: 10.0.17.2
-* `Account IP`: 10.0.17112
+* `Account IP`: 10.0.17.112
 * `Subnet`: /24 (255.255.255.0)
 * `LAN`: 10.0.5.2
 * `Network`: 10.0.5.0
