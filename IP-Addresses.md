@@ -14,6 +14,7 @@
 
 ### ad01
 * `ad01 IP`: 10.0.5.5
+* `ad01 Assessment IP`: 10.0.5.6
 * `ad01 Mask`: 255.255.255.0
 * `ad01 Gateway`: 10.0.5.2 (fw01 needs to be running while you do this)
 * `ad01 DNS`: 10.0.5.2
@@ -21,6 +22,7 @@
 
 ### dhcp01
 * `IP & Mask`: 10.0.5.3 /24
+* `Assessment IP`: 10.0.5.4
 * `Gateway`: 10.0.5.2
 * `DNS`: 10.0.5.5
 * `Search Domain`: [name].local
