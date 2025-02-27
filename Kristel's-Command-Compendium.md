@@ -16,6 +16,7 @@
 * `gpresult /scope computer /r`: Shows the full scope of group policies for that device
 
 ## Linux
+* `ping -c 1 [domain or IP]`: Ping command for firewall shell
 * `ls`: Lists the contents in a directory, can be paired with `-la ~` to view hidden files
 * `history | head -n 10`: History displays the history of commands used by the user, with `|` piping `head -n 10` to display the first 10 entries in the list
 * `history -c`: Clears the history of the .bash_history file
