@@ -34,7 +34,7 @@
 * `grep [input]`: Searches for the [input] item in a file or directory that matches the name, `egrep` does the same but without being regex sensitive
 * `sudo nano /etc/dhcp/dhcpd.conf`: Allows the user to edit the DHCPD config file to add or remove lines of code
 * `default-lease-time [integer]`: Sets the default lease time for a DHCP client, used in the dhcpd.conf file
-* `max-lease-time [integer`: Sets the maximum length of time for a DHCP client, used in the dhcpd.conf file
+* `max-lease-time [integer]`: Sets the maximum length of time for a DHCP client, used in the dhcpd.conf file
 * `sudo -i`: Elevates user to root
 * `clear`: Clears screen
 * `useradd`: Adds a new user
@@ -50,7 +50,7 @@
 * `pwd`: View the directory you are in
 * `echo [input] > [file name]`: Redirects input into a new or specified file
 * `cat`: Displays content of a file or directory
-* `exist`: Exits out of an account or the console itself
+* `exit`: Exits out of an account or the console itself
 * `chgrp [group name] [directory or file within]`: Changes the group for the specified directory or file within that directory
 * `chmod [g,u,o](+/-)[r,w,e]`: Edits permissions for either a group, user or other. `+` adds permissions while `-` removes them.
 * `echo [input] >> [file name]`: Appends input to the file rather than replacing it
