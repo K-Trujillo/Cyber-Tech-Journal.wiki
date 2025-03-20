@@ -10,4 +10,4 @@ In this lab, we set up a file sharing server and created a group policy to link 
 * `gpupdate /force`: Forcibly updates the group policies
 
 ## Issues Encountered:
-During the last deliverable for the lab, I encountered an issue where the group policy .
+During the last deliverable for the lab, I encountered an issue where the group policy would not apply to the users and computers specified. It turned out that the created group policy had no group added to its security filtering system despite the rest of policy being properly setup. After adding the Sales-Users and Domain Computers group to the security filtering of the group policy, I was able to successfully add the group policy to all users and computers under the Sales-Users group.
