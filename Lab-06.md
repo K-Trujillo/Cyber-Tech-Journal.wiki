@@ -1,6 +1,6 @@
 # Lab 06
 ## Lab Description:
-In this lab, we set up a group policy to add a file sharing server to users and computers added to newly created Sales Users group.
+In this lab, we set up a file sharing server and created a group policy to link the file server to a mapped drive to users and computers in the Sales Users group.
 
 ## Useful Commands:
 
@@ -10,4 +10,4 @@ In this lab, we set up a group policy to add a file sharing server to users and 
 * `gpupdate /force`: Forcibly updates the group policies
 
 ## Issues Encountered:
-No issues were encountered during the setup of the assignment.
+During the last deliverable for the lab, I encountered an issue where the group policy .
