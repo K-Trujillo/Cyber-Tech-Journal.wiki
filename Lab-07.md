@@ -1,6 +1,6 @@
 # Lab 07
 ## Lab Description:
-In this lab, we a web server using Apache and joined it to the local domain.
+In this lab, we set up a web server using Apache and joined it to the local domain.
 
 ## Useful Commands:
 
