@@ -33,3 +33,8 @@ In this lab, we a web server using Apache and joined it to the local domain.
 
 
 ## Issues Encountered:
+There were no major issues encountered during this lab. The only issue faced was during the attempt to join the Linux workstation to the Windows Domain. I was getting an error regarding the hostname of the device and that it couldn't connect to the domain because of it. It had turned out that I forgot to setup the hostname for the web server, and once I gave the web server the correct name I was able to join it to the Windows domain.
+
+## Apache Installation & Firewall-cmd Configs
+
+## Linux Domain Join
