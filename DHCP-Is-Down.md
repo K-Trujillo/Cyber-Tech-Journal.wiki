@@ -20,4 +20,10 @@ In order to configure a DHCP server through Windows, you may go through the foll
 3. After installing DHCP, click on `Complete DHCP configuration` at the end of the installation process page. Specify the credentials you want to use to authorize the DHCP server in the ADDS.
 3. Go over to the `Tools` tab of your Server Manager, and select `Add Roles and Features`.
 4. Select the server which the ADDS is hosted on, go over to features and select the drop-down button in front of `Remote Server Administration Tools` which will show the available features under it. Select the drop down for `Role Administration Tools` and install `DHCP Server Tools`.
-5. 
+5. Go to the `Tools` tab again and select `DHCP`; this will open up the DHCP application to edit the settings of the servers you have DHCP installed on.
+6. Select `DHCP`, right click to add a server and locate the server that has DHCP services. It should show up at the bottom under `This authorized DHCP server`, and select the option and the server. This will add the server to the DHCP directory which will allow you to view the server and the various services within it, including IPv4, IPv6, leases, and connected devices.
+7. Right click the directory titled `IPv4``, and select the `New Scope` option. This will open the New Scope wizard to add a new scope to your IPv4 settings.
+8. Enter in the name for the scope, starting and ending IP address, the subnet mask to be used, as well as the lease time.
+9. Enter in the router IP/Gateway address and add it to the server settings.
+10. At the Domain Name and DNS Server section of the wizard, enter in the parent domain for the DHCP server (it should already be setup for you). Copy and paste the parent domain name to the section titled `Server name:`, and remove the IP listed in the `IP Address:` section. After entering the server name, click on the button titled `Resolve` and re-add the IP address back into the list. It will take some time to resolve, this is normal!
+11. 
