@@ -26,4 +26,9 @@ In order to configure a DHCP server through Windows, you may go through the foll
 8. Enter in the name for the scope, starting and ending IP address, the subnet mask to be used, as well as the lease time.
 9. Enter in the router IP/Gateway address and add it to the server settings.
 10. At the Domain Name and DNS Server section of the wizard, enter in the parent domain for the DHCP server (it should already be setup for you). Copy and paste the parent domain name to the section titled `Server name:`, and remove the IP listed in the `IP Address:` section. After entering the server name, click on the button titled `Resolve` and re-add the IP address back into the list. It will take some time to resolve, this is normal!
-11. 
+11. Skip the `WINS` section and complete the wizard, this should finish up the process of setting up the DHCP server.
+12. In the device where you want to change the DHCP settings for, open up PowerShell and enter in `ipconfig /release`
+13. Then enter in the command `ipconfig /renew`
+14. After entering both commands, enter in `ipconfig /all` to double check that your device is successfully connected to the new DHCP server.
+
+If all steps were followed successfully, your device should now be able to connect to the new DHCP server and access the Internet! Happy Trails!
