@@ -70,7 +70,7 @@
       </ol>
       </details>
 </details>
-* **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)** 
+* **[SYS-255](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255)**
     <details> <summary>NET-150</summary>
     <details> <summary>Week One</summary>
       <ol type="I">
