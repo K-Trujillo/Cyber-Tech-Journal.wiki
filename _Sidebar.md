@@ -2,7 +2,76 @@
 * **[Home](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki)**
 * **[SEC-110](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SEC-110)**
 * **[SYS-255](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255)**
-* **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)** <details> <summary>NET-150</summary>
+<details> <summary>SYS-255</summary>
+    <details> <summary>Week One</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-one---module-one">Week One</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-01">Lab 01</a>
+      </ol>
+      </details>
+    <details> <summary>Week Two</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-two---module-two">Week Two</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-02">Lab 02</a>
+      </ol>
+      </details>
+    <details> <summary>Week Five</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-five">Week Five</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-03">Lab 03</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-04">Lab 04</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Securing-SSH">Securing SSH</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Six</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-six">Week Six</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Linux-File-Permissions">Linux File Permissions</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-05">Lab 05</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Seven</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-seven">Week Seven</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Eight</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-eight">Week Eight</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-06">Lab 06</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Nine</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-nine">Week Nine</a>
+      <br>
+      </ol>
+      </details>
+    <details> <summary>Week Ten</summary>
+      <ol type="I">
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-255#week-ten">Week Ten</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-07">Lab 07</a>
+      <br>
+      <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/DHCP-Is-Down">DHCP Is Down</a>
+      <br>
+      </ol>
+      </details>
+</details>
+* **[NET-150](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-150)** 
+    <details> <summary>NET-150</summary>
     <details> <summary>Week One</summary>
       <ol type="I">
       <li><a href="https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Week-One">Week One</a>
