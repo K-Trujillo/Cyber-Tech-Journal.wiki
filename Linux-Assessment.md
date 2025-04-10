@@ -18,5 +18,7 @@ What To Do:
 * Set up Apache server and add to domain
    * [See Lab07](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-07)
 * Set up WordPress in Linux Rocky OS
-   * [See Linux Installation Here](https://ciq.com/blog/how-to-install-wordpress-on-rocky-linux/)
-   * [Or Here](https://www.linuxhelp.com/how-to-install-wordpress-cms-on-rocky-linux-9-2)
+   * [CQI Blog](https://ciq.com/blog/how-to-install-wordpress-on-rocky-linux/)
+   * [Linux Help](https://www.linuxhelp.com/how-to-install-wordpress-cms-on-rocky-linux-9-2)
+   * [Cloud Spinx](https://cloudspinx.com/install-wordpress-with-nginx-on-rocky-linux-almalinux/)
+   * [WordPress Docs](https://docs.rockylinux.org/guides/cms/wordpress-on-lamp/)
