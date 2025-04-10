@@ -19,3 +19,4 @@ What To Do:
    * [See Lab07](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-07)
 * Set up WordPress in Linux Rocky OS
    * [See Linux Installation Here](https://ciq.com/blog/how-to-install-wordpress-on-rocky-linux/)
+   * [Or Here](https://www.linuxhelp.com/how-to-install-wordpress-cms-on-rocky-linux-9-2)
