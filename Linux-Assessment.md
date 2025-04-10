@@ -10,7 +10,7 @@ What To Do:
       * ``usermod -- aG wheel kristel``
    * Change blog01 name ``blog01-kristel``
    * Change IP settings:
-      * IP: 10.0.5.11
+      * IP: 10.0.5.22
       * Gateway: 10.0.5.2
       * DNS: 10.0.5.6
       * Search domains: ``kristel.local``
