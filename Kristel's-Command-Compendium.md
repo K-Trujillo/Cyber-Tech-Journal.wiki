@@ -43,7 +43,7 @@
 * `ls -ld [directory]`: More specified, shows permissions for that directory and what group they are in
 * `ls -l [directory]`: More specified, shows permissions for directories and files and what group those items are in
 * `groupadd`: Adds a group
-* `usermod --aG [group name] [user name]`: Adds a user to a specified group
+* `usermod -aG [group name] [user name]`: Adds a user to a specified group
 * `mkdir`: Creates a directory
 * `rm`: Removes a directory or file
 * `su - [user]`: Access a user's account
