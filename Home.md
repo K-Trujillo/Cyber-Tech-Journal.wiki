@@ -6,9 +6,12 @@
 * [[SEC-110]]
 * [[NET-150]]
 * [[SYS-255]]
+* [[SEC-350]]
 
 ***
 ## General Topics
 > List of general topics touched upon during each course
 * Networking
 * Security
+* Linux
+* Firewalls
