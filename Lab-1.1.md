@@ -26,7 +26,7 @@ Routing & DMZ
 * `set system name-server [DEFAULT GATEWAY]`: Sets the name-server to the given IP address
 
 **RockyOS**
-* `
+* `nmtui`: Brings up a GUI to change system host name and IP addresses
 
 ## Issues Encountered:
 Ethernet disconnected when testing IP address, had to switch to wired connection to add in the IP address, netmask, gateway and DNS manually.
