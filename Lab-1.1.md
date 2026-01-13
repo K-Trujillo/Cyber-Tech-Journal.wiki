@@ -26,6 +26,8 @@ Routing & DMZ
 * `set system name-server [DEFAULT GATEWAY]`: Sets the name-server to the given IP address
 
 **RockyOS**
+
+[Lab03 Linux - SYS-255](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit?tab=t.0#heading=h.4t7nt7wg2rro)
 * `nmtui`: Brings up a GUI to change system host name and IP addresses
 
 ## Issues Encountered:
