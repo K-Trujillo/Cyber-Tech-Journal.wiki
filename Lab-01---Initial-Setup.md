@@ -18,6 +18,7 @@ Originally, while first setting up wks01, I was unable to connect to the interne
 ## Setup Notes:
 
 * When setting up all the vms, ensure that all of them are configured correctly, especially down to the port model.
+* Remember and/or write down your passwords; create a secure yet memorable password.
 
 ## Research Topics:
 
