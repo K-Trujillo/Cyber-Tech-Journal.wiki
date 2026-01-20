@@ -7,6 +7,7 @@ In this lab, we set up the various virtual machines in Proxmox and joined them t
 * `Whoami`: Displays the workstation's name
 * `hostname`: Displays the name of the user
 * `SConfig`: Pulls up the SConfig CLI for editing server settings
+* `Get-AdComputer -Filter *`: Shows all of the connected machines in the domain
 
 
 ## Issues Encountered:
