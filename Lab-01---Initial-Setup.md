@@ -12,6 +12,9 @@ In this lab, we set up the various virtual machines in Proxmox and joined them t
 ## Issues Encountered:
 Originally, while first setting up wks01, I was unable to connect to the internet. I had to switch fw01 from VirtlO to Vmware vmx. This allowed me to access the internet on wks01 to continue the lab.
 
+### Tip:
+* Intel E1000 is very reliable in terms of port model!
+
 ## Setup Notes:
 
 * When setting up all the vms, ensure that all of them are configured correctly, especially down to the port model.
