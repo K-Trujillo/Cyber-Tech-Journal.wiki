@@ -1,6 +1,6 @@
 # Lab 01
 ## Lab Description:
-In this lab, we set up the workstation environment for Windows in vSphere vCenter.
+In this lab, we set up the various virtual machines in Proxmox and joined them to our local domain (kristel.local for me).
 
 ## Useful Commands:
 
