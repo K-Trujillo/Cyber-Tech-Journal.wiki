@@ -25,10 +25,7 @@ Routing & DMZ
 * `set protocols static route 0.0.0.0/0 next-hop [DEFAULT GATEWAY]`: Begins static routing to the default gateway
 * `set system name-server [DEFAULT GATEWAY]`: Sets the name-server to the given IP address
 
-**RockyOS**
-
-[Lab03 Linux - SYS-255](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit?tab=t.0#heading=h.4t7nt7wg2rro)
-* `nmtui`: Brings up a GUI to change system host name and IP addresses
+**RSyslog**
 
 ## Issues Encountered:
 Ethernet disconnected when testing IP address, had to switch to wired connection to add in the IP address, netmask, gateway and DNS manually.
