@@ -27,5 +27,17 @@ Routing & DMZ
 
 **RSyslog**
 
+Server:
+* `firewall-cmd --zone=public --add-port=514/tcp --permanent`: Adds TCP port 514
+* `firewall-cmd --zone=public --add-port=514/udp --permanent`: Adds UDP port 514
+* `sudo dnf install rsyslog`: Installs RSyslog (if it's not installed - remember to enable and start it!)
+* `systemctl status rsyslog`: Checks the status of RSyslog
+* `systemctl restart rsyslog`: Restarts rsyslog
+* `sudo ss -tulpn | grep "514"`: Checks to see if RSyslog is listening to TCP port 514
+* `/etc/rsyslog.conf`: Used to edit RSyslog's configs. Uncomment UDP and TCP reception to receive RSyslog messages over ports
+
+Client:
+* `/etc/rsyslog.d/[FILE NAME].conf > user.notice @[IP ADDR]`: User=Syslog facility, notice=syslog priority, @=UDP/@@=TCP, [IP ADDR]=Remote Syslog Server
+
 ## Issues Encountered:
 Ethernet disconnected when testing IP address, had to switch to wired connection to add in the IP address, netmask, gateway and DNS manually.
