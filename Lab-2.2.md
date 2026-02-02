@@ -10,40 +10,36 @@ Timezones & Logging
 * `sudo cat /var/log/syslog`: Shows logs for Ubuntu linux
 * `sudo nano /etc/rsyslog.conf`: Allows the user to edit the rsyslog config
    * Disable/comment out `$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat` for increased fidelity & timezone info!
+* `ssh [USER]@[IP ADDRESS]`: Allows the user to ssh into another device as a user for that device
 
 **Rocky:**
 * `sudo cat /var/log/messages`: Shows logs for Rocky linux
+* `ssh [USER]@[IP ADDRESS]`: Allows the user to ssh into another device as a user for that device
+* `hostname`: Shows the system hostname
+* `sudo dnf install wget`: Installs wget
+* `sudo dnf install tree -y`: Installs tree
+* `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`: Installs the custom sec350 rsyslog config. SAVE THIS TO /etc/rsyslog.d OR YOU'LL BE SMOKED IN A DRIVE-BY ELDRITCH BLAST SHOOTING!!!
+* `sudo systemctl restart rsyslog`: Restarts rsyslog
+* `ls -lR --color /var/log/remote-syslog/`: shows all of the folders and files in the remote-syslog dir. MAKE SURE YOU RUN A LOGGER ON ANOTHER SYSTEM OR ELSE THERE WILL BE NOTHING THERE AND YOU WILL TROUBLESHOOT FOR 15 MINUTES TO FIGURE OUT WHY IT DOESN'T EXIST!!!
 
 **VyOS:**
-* Configure - Change the running configuration
-* Commit - Apply running changes
-* Save - Allow committed changes to persist after reloading
-* Exit - Leave configuration
 * `set system host-name [HOSTNAME]`: Change VyOS hostname
 * `show interfaces`: Shows interfaces for the machine
-* `delete interfaces ethernet [ETHERNET] address dhcp`: Removes DHCP configurations in the selected interface
-* `set interfaces ethernet [ETHERNET] description [DESCRIPTION]`: Adds a description to the given interface
-* `set interfaces ethernet [ETHERNET] address [IP ADDRESS/MASK]`: Sets the IP address and subnet mask for the given ethernet connection
-* `set protocols static route 0.0.0.0/0 next-hop [DEFAULT GATEWAY]`: Begins static routing to the default gateway
-* `set system name-server [DEFAULT GATEWAY]`: Sets the name-server to the given IP address
 
 **RSyslog**
 
 Server:
-* `firewall-cmd --zone=public --add-port=514/tcp --permanent`: Adds TCP port 514
-* `firewall-cmd --zone=public --add-port=514/udp --permanent`: Adds UDP port 514
-* `sudo dnf install rsyslog`: Installs RSyslog (if it's not installed - remember to enable and start it!)
-* `systemctl status rsyslog`: Checks the status of RSyslog
-* `systemctl restart rsyslog`: Restarts rsyslog
-* `sudo ss -tulpn | grep "514"`: Checks to see if RSyslog is listening to TCP port 514
-* `/etc/rsyslog.conf`: Used to edit RSyslog's configs. Uncomment UDP and TCP reception to receive RSyslog messages over ports
+* `sudo vi /etc/rsyslog.conf`:
+   * Comment out `Provides UDP syslog reception` modules & input
+   * Comment out `Provides TCP syslog reception` modules & input
+   * Do these if you want to make your own custom rsyslog drop-in file!
 
 Client:
-* `/etc/rsyslog.d/[FILE NAME].conf > user.notice @[IP ADDR]`: User=Syslog facility, notice=syslog priority, @=UDP/@@=TCP, [IP ADDR]=Remote Syslog Server
+* `/etc/rsyslog.d/[FILE NAME].conf > authpriv.* @[IP ADDRESS]`: Forwards all authentication events to the IP address of the syslog server
 
 ## Tips
 **How to Install Google Remote Desktop:**
-* Link [Here](https://champlain.instructure.com/courses/2616664/assignments/40127546?module_item_id=122443151)
+* Link:[Here](https://champlain.instructure.com/courses/2616664/assignments/40127546?module_item_id=122443151)
 
 ## Issues Encountered:
 Ethernet disconnected when testing IP address, had to switch to wired connection to add in the IP address, netmask, gateway and DNS manually.
