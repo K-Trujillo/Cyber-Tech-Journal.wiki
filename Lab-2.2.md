@@ -23,8 +23,7 @@ Timezones & Logging
 * `ls -lR --color /var/log/remote-syslog/`: shows all of the folders and files in the remote-syslog dir. MAKE SURE YOU RUN A LOGGER ON ANOTHER SYSTEM OR ELSE THERE WILL BE NOTHING THERE AND YOU WILL TROUBLESHOOT FOR 15 MINUTES TO FIGURE OUT WHY IT DOESN'T EXIST!!!
 
 **VyOS:**
-* `set system host-name [HOSTNAME]`: Change VyOS hostname
-* `show interfaces`: Shows interfaces for the machine
+* `set system syslog remote [IP ADDRESS] facility authpriv level info`: Adjusts the VyOS config to send auth messages to the IP address of the syslog device
 
 **RSyslog**
 
