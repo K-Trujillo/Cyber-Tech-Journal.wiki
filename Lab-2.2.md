@@ -41,4 +41,4 @@ Client:
 * Link:[Here](https://champlain.instructure.com/courses/2616664/assignments/40127546?module_item_id=122443151)
 
 ## Issues Encountered:
-Ethernet disconnected when testing IP address, had to switch to wired connection to add in the IP address, netmask, gateway and DNS manually.
+Despite setting up Google Remote Desktop, I remain unable to connect to the Ubuntu system through it.
