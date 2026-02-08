@@ -4,6 +4,10 @@ Routing & DMZ
 
 ## Useful Commands:
 
+**Windows:**
+* `net user [USERNAME] [PASSWORD] /add`: Adds a new user
+* `net localgroup [GROUPNAME] [USERNAME] /add`: Adds the user to the group
+
 **Ubuntu:**
 
 Netplan:
