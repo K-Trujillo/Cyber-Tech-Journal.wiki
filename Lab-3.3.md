@@ -1,4 +1,4 @@
-# Lab 1.1
+# Lab 3.1
 ## Lab Description:
 Routing & DMZ
 
