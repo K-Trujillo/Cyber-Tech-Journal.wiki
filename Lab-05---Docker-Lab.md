@@ -1,4 +1,4 @@
-# Lab 02
+# Lab 05
 ## Lab Description:
 In this lab, we set up SNMP services using pfSense, configuring nmon01 as the SNMP client with web01 as the server.
 
