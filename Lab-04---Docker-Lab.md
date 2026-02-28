@@ -15,6 +15,11 @@ In this lab, we installed and configured Docker and imported images for it. Fina
 * `docker images`: Shows all downloaded images
 * `docker run -it [IMAGE NAME]`: Runs the Docker image
 * `docker run -d -P docker/getting-started`: Downloads the getting started image along with its dependencies
+* `docker ps`: Shows all running Docker images as well as the ports they are on and other information on them
+* `docker stop [IMAGE NAME]`: Stops the specified image
+* `docker compose up -d`: Deploys the newly created Docker compose file
+* `docker compose down`: Stops and removes the container
+* `docker compose down -v`: Deletes all data and named volumes from the container
 
 ## Commands to Install Docker:
 
