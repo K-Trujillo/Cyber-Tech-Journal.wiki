@@ -54,4 +54,22 @@ I encountered issues in regards to using Docker Compose; when using Docker Compo
 
 * When setting up an Ubuntu device in CLI, ensure that you edit the following files: `etc/netplan/50-cloud-init.yaml`, `etc/cloud/cloud.cfg`, `etc/hosts`, and `etc/resolv.conf`. These are needed to ensure proper connectivity. Especially ensure that you change your hosts file with your updated IP address and hostname as once you change them, it will not automatically update the file. Here is an example of a netplan config file:
 
+**50-cloud-init.yaml**
+
 <img width="511" height="258" alt="netplan" src="https://github.com/user-attachments/assets/823075b4-c064-451b-8dd8-ba7de90eb076" />
+
+**resolv.conf:**
+
+<img width="554" height="355" alt="deliverable0a" src="https://github.com/user-attachments/assets/9a5101b2-5e67-4f55-8167-459125c5193d" />
+
+**hosts:**
+
+<img width="403" height="145" alt="hosts" src="https://github.com/user-attachments/assets/0aefdade-c3d2-4cfd-ba62-c0e06e0949bb" />
+
+**cloud.cfg:**
+
+<img width="526" height="327" alt="cloud" src="https://github.com/user-attachments/assets/655530d6-9e1b-418f-b22d-19afb52d8976" />
+
+**Here is a Docker Compose file example for creating a WordPress image:**
+
+<img width="441" height="393" alt="compose" src="https://github.com/user-attachments/assets/38c3cd6f-c6fd-4d85-9c11-9dcc4f666dbe" />
