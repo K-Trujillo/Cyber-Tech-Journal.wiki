@@ -20,6 +20,7 @@ In this lab, we installed and configured Docker and imported images for it. Fina
 * `docker compose up -d`: Deploys the newly created Docker compose file
 * `docker compose down`: Stops and removes the container
 * `docker compose down -v`: Deletes all data and named volumes from the container
+* `usermod -aG sudo [USERNAME]`: Adds a user to the sudo group
 
 ## Commands to Install Docker:
 
@@ -42,12 +43,15 @@ In this lab, we installed and configured Docker and imported images for it. Fina
 * `docker compose --version`
 
 ## Issues Encountered:
-I had to install nslookup and tcpdump on nmon01 and web01 respectively as they were not installed natively on those VMs. As well, web01's connectivity went down one evening over the weekend where it could not ping outside of the domain, and wks01's firewall prevented web01 from pinging it.
+I encountered issues in regards to using Docker Compose; when using Docker Compose, it no longer uses `docker-compose`, but rather `docker compose`. As well, I had trouble configuring Ubuntu for connectivity with its `50-cloud-init.yaml` file. I had to adjust the gateway and local domains I typed in, and I had to edit `cloud.cfg`, `hosts` and `resolv.conf` in order to connect to my domain. I also had to edit the `cloud.cfg` file in order for the hostname to remain the same after restarting. YAML itself gave me trouble due to its formatting.
 
 ### Tip:
 * Ensure your VMs are properly added to the network by checking the Ethernet connections.
+* When adding a user, always do `adduser`
+* Double check your YAML indenting!
 
 ## Setup Notes:
 
-* When setting up remote management, go to the Windows VM you want to manage and enable remote management on it (command shown above).
-* If you're having issues with nslookup not showing the correct DNS information after changing it on a different machine, remember to flush the DNS cache
+* When setting up an Ubuntu device in CLI, ensure that you edit the following files: `etc/netplan/50-cloud-init.yaml`, `etc/cloud/cloud.cfg`, `etc/hosts`, and `etc/resolv.conf`. These are needed to ensure proper connectivity. Especially ensure that you change your hosts file with your updated IP address and hostname as once you change them, it will not automatically update the file. Here is an example of a netplan config file:
+
+<img width="511" height="258" alt="netplan" src="https://github.com/user-attachments/assets/823075b4-c064-451b-8dd8-ba7de90eb076" />
