@@ -13,6 +13,7 @@ Network Firewalls
 * `set firewall ipv4 name [RULE NAME] rule [#] protocol "[PROTOCOL]"`:
 * `set firewall ipv4 name [RULE NAME] rule [#] destination port [PORT NUMBER]`:
 * `set firewall ipv4 name [RULE NAME] rule [#] destination address [IP ADDRESS]`:
+* `set firewall ipv4 name [RULE NAME] rule [#] source address [IP ADDRESS]`:
 * `set firewall ipv4 name [RULE NAME] rule [#] outbound-interface name [INTERFACE]`:
 * `set firewall ipv4 name [RULE NAME] rule 1 state established`:
 
