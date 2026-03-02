@@ -9,12 +9,12 @@ Network Firewalls
 **Rocky:**
 
 **Vyos:**
-* `set firewall ipv4 name WAN-to-DMZ rule 10 action "[ACTION TYPE]"`:
-* `set firewall ipv4 name WAN-to-DMZ rule 10 protocol "[PROTOCOL]"`:
-* `set firewall ipv4 name WAN-to-DMZ rule 10 destination port [PORT NUMBER]`:
-* `set firewall ipv4 name WAN-to-DMZ rule 10 destination address [IP ADDRESS]`:
-* `set firewall ipv4 name WAN-to-DMZ rule 10 outbound-interface name [INTERFACE]`:
-* `set firewall ipv4 name DMZ-to-WAN rule 1 state established`:
+* `set firewall ipv4 name [RULE NAME] rule [#] action "[ACTION TYPE]"`:
+* `set firewall ipv4 name [RULE NAME] rule [#] protocol "[PROTOCOL]"`:
+* `set firewall ipv4 name [RULE NAME] rule [#] destination port [PORT NUMBER]`:
+* `set firewall ipv4 name [RULE NAME] rule [#] destination address [IP ADDRESS]`:
+* `set firewall ipv4 name [RULE NAME] rule [#] outbound-interface name [INTERFACE]`:
+* `set firewall ipv4 name [RULE NAME] rule 1 state established`:
 
 **Tips:**
 
