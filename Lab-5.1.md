@@ -8,6 +8,7 @@ In this lab, we used CEWL, rsmangler and hydra to guess the passwords of several
 * `rsmangler -f [INPUT FILE TO MANGLE] -m [MINIMUM LENGTH OF STRING] -x [MAXIMUM LENGTH OF STRING] -o [OUTPUT FILE]`: Mangles content within a file with a minimum and maximum length of the mangled output. This is then outputed to a named file.
 * `hydra -l [USERNAME] -P [FILE] -t 4 -K ssh`: Uses Hydra to look for a valid password for the username with the number of tasks being 4 and does not repeat failed attempts. This is done through ssh.
 * `hydra -l [USERNAME] -P [PASSWD FILE] http-post://[IP ADDR]:[PORT]/[PAGE]`: A Hydra session directly into an http page
+* `rsmangler --file [FILE INPUT] -m [MINIMUM] -x [MAXIMUM] > [OUTPUT FILE]`: Another method of exporting mangled passwds to a file
 
 ## Tips:
 * Set up a `.gitignore` file to put in files that you don't want uploaded to Github, especially larger files that might not be pushed correctly to the repo.
@@ -23,8 +24,8 @@ Format: username-passwd
 
 ### HTTP
 * Pippin: pippin-
-* Samwise: samwise-
-* Frodo: frodo-
+* Samwise: samwise-[Brandywine - mangle]
+* Frodo: frodo-1Brandywine
 * Bilbo: bilbo-
 
 ### SSH
