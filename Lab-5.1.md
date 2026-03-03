@@ -16,3 +16,12 @@ In this lab, we used CEWL, rsmangler and hydra to guess the passwords of several
 
 ## Issues Encountered:
 An issue I encountered during the lab was assembling my hydrassh.sh script so that I can easily repeat hydra attempts. I kept appending `-` to my services, which would break my script. Removing the `-` ended up fixing my script. I also had an issue trying to determine what service to use to get into 10.0.5.21/admin. Originally, I thought I had to use HTTP specifically instead of ssh in order to get the name and passwords. However, I could still use ssh to get the user and password information.
+
+## Captured Users:
+Format: username-passwd
+
+* Pippin:
+* Samwise:
+* Frodo:
+* Bilbo:
+* Peregin: peregin.took-
