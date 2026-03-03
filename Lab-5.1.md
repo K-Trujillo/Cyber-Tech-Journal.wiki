@@ -22,14 +22,13 @@ An issue I encountered during the lab was assembling my hydrassh.sh script so th
 Format: username-passwd
 
 ### HTTP
-* Pippin: 
-* Samwise:
-* Frodo:
-* Bilbo:
+* Pippin: pippin-
+* Samwise: samwise-
+* Frodo: frodo-
+* Bilbo: bilbo-
 
 ### SSH
-* Pippin: 
-* Samwise:
-* Frodo:
-* Bilbo:
-* Peregin: peregin.took-
+* Pippin: peregin.took-
+* Samwise: samwise.gamgee-
+* Frodo: frodo.baggins-
+* Bilbo: bilbo.baggins-
