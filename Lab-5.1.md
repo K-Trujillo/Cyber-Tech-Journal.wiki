@@ -7,6 +7,7 @@ In this lab, we used CEWL, rsmangler and hydra to guess the passwords of several
 * `cewl -d 5 -m 4 -w [TEXTFILE] [IP ADDRESS]`: Creates a list of words from the given IP address and page, outputs it to a file with a depth of 2 and a minimum word length of 4.
 * `rsmangler -f [INPUT FILE TO MANGLE] -m [MINIMUM LENGTH OF STRING] -x [MAXIMUM LENGTH OF STRING] -o [OUTPUT FILE]`: Mangles content within a file with a minimum and maximum length of the mangled output. This is then outputed to a named file.
 * `hydra -l [USERNAME] -P [FILE] -t 4 -K ssh`: Uses Hydra to look for a valid password for the username with the number of tasks being 4 and does not repeat failed attempts. This is done through ssh.
+* `hydra -l [USERNAME] -P [PASSWD FILE] http-post://[IP ADDR]:[PORT]/[PAGE]`: A Hydra session directly into an http page
 
 ## Tips:
 * Set up a `.gitignore` file to put in files that you don't want uploaded to Github, especially larger files that might not be pushed correctly to the repo.
@@ -20,7 +21,14 @@ An issue I encountered during the lab was assembling my hydrassh.sh script so th
 ## Captured Users:
 Format: username-passwd
 
-* Pippin:
+### HTTP
+* Pippin: 
+* Samwise:
+* Frodo:
+* Bilbo:
+
+### SSH
+* Pippin: 
 * Samwise:
 * Frodo:
 * Bilbo:
