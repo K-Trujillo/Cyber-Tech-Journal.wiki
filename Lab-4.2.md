@@ -9,6 +9,8 @@ Network Firewalls
 **Rocky:**
 
 **Vyos:**
+* `set firewall zone [ZONE NAME]`: Creates a named firewall zone
+* `set firewall zone [ZONE NAME] member interface [ETHERNET INTERFACE]`: Links the zone to an ethernet interface
 * `set firewall ipv4 name [RULE NAME] rule [#] action "[ACTION TYPE]"`:
 * `set firewall ipv4 name [RULE NAME] rule [#] protocol "[PROTOCOL]"`:
 * `set firewall ipv4 name [RULE NAME] rule [#] destination port [PORT NUMBER]`:
