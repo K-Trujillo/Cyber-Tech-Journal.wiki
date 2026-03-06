@@ -12,6 +12,7 @@ Network Firewalls
 * `set firewall zone [ZONE NAME]`: Creates a named firewall zone
 * `set firewall zone [ZONE NAME] member interface [ETHERNET INTERFACE]`: Links the zone to an ethernet interface
 * `set firewall ipv4 name [RULE NAME] default-action drop`: Creates a default drop rule for the firewall rule
+* `set firewall ipv4 name [RULE NAME] default-log`: Creates a default log for the firewall rule
 * `set firewall zone [ZONE NAME] firewall name [RULE NAME]`: Assigns a firewall to a zone
 * `set firewall ipv4 name [RULE NAME] rule [#] action "[ACTION TYPE]"`:
 * `set firewall ipv4 name [RULE NAME] rule [#] protocol "[PROTOCOL]"`:
