@@ -19,14 +19,18 @@ Network Firewalls
 * `set firewall ipv4 name [RULE NAME] rule 1 state established`: Sets the firewall rule to have established connections
 * `show configuration commands > /config/[FILE NAME].txt`: Exports all configurations as a text file
 * `scp [DIRECTORY/FILE NAME] [USERNAME]@[IP ADDRESS]:[PATH/TO/DESTINATION/FILE NAME]`: Exports a file to another VM to the desired location
+* `show firewall zone-policy`: Shows all the zone policies for the firewall
 
 **Tips:**
 - Always make sure that you add in action [ACTION TYPE] and set the protocol type when adding in a new firewall rule!
 - Always double check your configurations when setting up the firewall!
 - Use SCP to transfer your configuration files over to another machine!
+- Always make sure to double check the instructions for the lab!
+- Always remember or write down your passwords!
+- You can use tab in Vyos to show the available options for a specific command
 
 ## Issues Encountered:
 
 Many.
 
-I encountered many issues regarding the firewall setup for both the fw01 and fw-mgmt VMs. These mainly included connectivity problems between the different networks not being able to communicate with each other.
+I encountered many issues regarding the firewall setup for both the fw01 and fw-mgmt VMs. These mainly included connectivity problems between the different networks not being able to communicate with each other. These were resolved by adjusting the rules either to accept connections from certain outside machines or adjusting the range of IP addresses needed. Troublshooting and determining where the problem in was vital as well, isolating where a problem is using connectivity checks and looking through logs to see where the firewall is dropping the connection packets.
