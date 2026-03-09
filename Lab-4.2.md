@@ -26,3 +26,7 @@ Network Firewalls
 - Use SCP to transfer your configuration files over to another machine!
 
 ## Issues Encountered:
+
+Many.
+
+I encountered
