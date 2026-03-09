@@ -29,4 +29,4 @@ Network Firewalls
 
 Many.
 
-I encountered
+I encountered many issues regarding the firewall setup for both the fw01 and fw-mgmt VMs. These mainly included connectivity problems between the different networks not being able to communicate with each other.
