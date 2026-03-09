@@ -34,3 +34,9 @@ Network Firewalls
 Many.
 
 I encountered many issues regarding the firewall setup for both the fw01 and fw-mgmt VMs. These mainly included connectivity problems between the different networks not being able to communicate with each other. These were resolved by adjusting the rules either to accept connections from certain outside machines or adjusting the range of IP addresses needed. Troublshooting and determining where the problem in was vital as well, isolating where a problem is using connectivity checks and looking through logs to see where the firewall is dropping the connection packets.
+
+## Vyos Firewall Configurations:
+
+**FW01**: [Configs](https://github.com/K-Trujillo/Cyber-Tech-Journal/blob/main/fw_configs/fw01-config.txt)
+
+**FW-MGMT**: [Configs](https://github.com/K-Trujillo/Cyber-Tech-Journal/blob/main/fw_configs/fw-mgmt-config.txt)
