@@ -1,4 +1,4 @@
-# Lab 02
+# Lab 6.1
 ## Lab Description:
 Port Forwarding
 
