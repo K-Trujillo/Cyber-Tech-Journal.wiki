@@ -17,4 +17,3 @@ Port Forwarding
 * `set nat destination rule [RULE #] translation port [PORT NUMBER]`: Sets the port number to be translated
 
 ## Issues Encountered:
-Despite setting up Google Remote Desktop, I remain unable to connect to the Ubuntu system through it. When setting up NAT for LAN, I accidentally put it in rule 10 as well, before finding out it needs to be in a separate rule.
