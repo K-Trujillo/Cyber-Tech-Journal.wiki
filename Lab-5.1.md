@@ -23,7 +23,7 @@ An issue I encountered during the lab was assembling my hydrassh.sh script so th
 Format: username-passwd
 
 ### HTTP
-* Pippin: pippin-
+* Pippin: pippin-adminPippin
 * Samwise: samwise-[Brandywine - mangle]
 * Frodo: frodo-1Brandywine
 * Bilbo: bilbo-
