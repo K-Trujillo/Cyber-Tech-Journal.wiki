@@ -21,6 +21,7 @@ An issue I encountered during the lab was assembling my hydrassh.sh script so th
 
 ## Captured Users:
 Format: username-passwd
+IP: 10.0.5.21
 
 ### HTTP
 * Pippin: pippin-adminPippin
