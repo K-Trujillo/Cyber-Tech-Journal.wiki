@@ -4,7 +4,7 @@ In this lab, we cracked passwords using John The Ripper & Hashcat.
 
 ## Useful Commands:
 
-* `
+* `unshadow [PASSWORD FILE] [SHADOW FILE] >> [UNSHADOW FILE].txt`: Creates an unshadowed file using contents from /etc/passwd and /etc/shadow.
 
 ## Tips:
 * 
