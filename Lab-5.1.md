@@ -25,12 +25,12 @@ IP: 10.0.5.21
 
 ### HTTP
 * Pippin: pippin-adminPippin
-* Samwise: samwise-[Brandywine - mangle]
+* Samwise: samwise-RosieRosie
 * Frodo: frodo-1Brandywine
-* Bilbo: bilbo-
+* Bilbo: bilbo-Rivendell107
 
 ### SSH
-* Pippin: peregin.took-
+* Pippin: peregrin.took-2BPeregrin
 * Samwise: samwise.gamgee-
 * Frodo: frodo.baggins-
 * Bilbo: bilbo.baggins-
