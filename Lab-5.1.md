@@ -31,7 +31,7 @@ IP: 10.0.5.21
 * Bilbo: bilbo-Rivendell107
 
 ### SSH
-* Pippin: peregrin.took-2BPeregrin
+* Pippin: peregrin.took-28Peregrin
 * Samwise: samwise.gamgee-
 * Frodo: frodo.baggins-
 * Bilbo: bilbo.baggins-
