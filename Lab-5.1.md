@@ -13,6 +13,7 @@ In this lab, we used CEWL, rsmangler and hydra to guess the passwords of several
 ## Tips:
 * Set up a `.gitignore` file to put in files that you don't want uploaded to Github, especially larger files that might not be pushed correctly to the repo.
 * When defining a server, don't append `-` to it, just leave it as is.
+* Hydra HTTP and Hydra SSH take different amounts of time to crack; prepare ahead!
 
 ## Reflection
 
