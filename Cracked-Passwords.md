@@ -11,3 +11,6 @@
 | gandalf.grey | gandalfrockyou | SSH |
 | boromir | BoRomir2000Z | SSH |
 | galadriel | galadrielarwen111 | SSH |
+| anonymous | anonymous@10.0.5.25 | FTP* |
+
+> *This is if the FTP server is anyonymous
