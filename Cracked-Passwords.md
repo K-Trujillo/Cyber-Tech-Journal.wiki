@@ -13,5 +13,6 @@
 | galadriel | galadrielarwen111 | SSH | 10.0.5.21 |
 | anonymous | anonymous@10.0.5.25 | FTP* | 10.0.5.25 |
 | peregrin.took | 1Tookie | SSH | 10.0.5.25 |
+| root | palentir | SSH | 10.0.5.25 |
 
 > *This is if the FTP server is anyonymous
