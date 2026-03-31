@@ -14,7 +14,7 @@ In this lab, we used reverse webshells to gain access into targets.
 * I used this [guide](https://medium.com/@kiptryin/reverse-shells-101-gaining-shell-access-with-python-and-bash-61faf539a822) to do a reverse shell session using python.
 
 ## Reflection
-I found this lab interesting as reverse shells feel complicated yet simple to pull off.
+I found this lab interesting as the reverse shells were intriguing to setup. First and foremost, you would have needed to have credentials into the victim's machine so that you can preform the reverse shell. Then you would have to setup a port for connection between yours and their machines. From there you have different ways of connecting back to your machine, either by php, python, or good old bash. I think the different methods of returning the control back to your computer was the most interesting part of the lab. Connecting to Windows is interesting as well as you have to consider the antivirus installed on it, so there are extra steps there to perform the reverse shell.
 
 ## Captured Users:
 [Crack Passwords](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Cracked-Passwords)
