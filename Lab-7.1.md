@@ -7,6 +7,7 @@ In this lab, we exploited Pippin using ftp, webshells and hash cat.
 * `hashcat -m 12100 -a 0 -o [OUTPUT FILE] [UNSHADOWED FILE] [WORDLIST FILE]`: Uses hashcat to crack a PBKDF2-HMAC-SHA512 hash. Note: you will have to remove the `:pbkdf2:` in the beginning and the `64` from the hash. Otherwise hashcat will not recognize it as a hash file.
 * `ftp [USERNAME*]:[IP ADDRESS]`: Logs into an FTP server. Note: username is only inputted if the FTP server is not anonymous. You cannot elevate to root if anonymous.
 * `mysql -u [USERNAME] -p [PASSWORD]`: Logs into a MySQL database.
+* `put [FILE NAME]`: Uploads a file to the FTP server.
 
 ## Tips:
 * PBKDF2-HMAC-SHA512 hashes are handled a little differently. You have to remove certain parts in order for hashcat to recognize it as a hash.
