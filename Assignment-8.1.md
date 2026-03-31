@@ -1,4 +1,4 @@
-# Activity 7.1
+# Activity 8.1
 ## Lab Description:
 In this lab, we learned about Weevely and used it to do an encoded webshell against Pippin.
 
