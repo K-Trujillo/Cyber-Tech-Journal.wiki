@@ -26,5 +26,8 @@ set firewall name WAN-IN rule 10 destination group port-group 'WEB-PORTS'
 set interfaces ethernet eth0 firewall in name 'WAN-IN'
 commit
 ```
+- List of ports to open (I think):
+   - TCP: 135, 139, 389, 464, 3268, 3269
+   - UDP: 88, 135, 138, 445, 53
 
 ## Issues Encountered:
