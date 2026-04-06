@@ -32,5 +32,8 @@ commit
 
 ## Tips:
 - Vyos Port Groups: https://docs.vyos.io/en/latest/configuration/firewall/groups.html#port-groups
+- Port reference 1: https://www.manageengine.com/products/ad-manager/blog/active-directory-firewall-ports.html
+- Port reference 2: https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements
+- Port reference 3: https://serverfault.com/questions/592579/joining-to-a-windows-domain-what-ports-are-needed
 
 ## Issues Encountered:
