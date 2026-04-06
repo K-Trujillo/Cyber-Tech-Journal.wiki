@@ -27,7 +27,7 @@ set interfaces ethernet eth0 firewall in name '[RULE NAME]'
 commit
 ```
 - List of ports to open (I think):
-   - TCP: 135, 139, 389, 464, 3268, 3269
+   - TCP: 135, 139, 389, 464, 3268, 3269, 3389 (this is for RDP)
    - UDP: 88, 135, 138, 445, 53
 
 ## Tips:
