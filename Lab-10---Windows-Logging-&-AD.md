@@ -30,4 +30,7 @@ commit
    - TCP: 135, 139, 389, 464, 3268, 3269
    - UDP: 88, 135, 138, 445, 53
 
+## Tips:
+- Vyos Port Groups: https://docs.vyos.io/en/latest/configuration/firewall/groups.html#port-groups
+
 ## Issues Encountered:
