@@ -23,7 +23,7 @@ set firewall ipv4 name [RULE NAME] rule [RULE NUMBER] protocol 'tcp'
 set firewall ipv4 name [RULE NAME] rule [RULE NUMBER] destination group port-group 'WEB-PORTS'
 
 # 3. Apply the ruleset to an interface (But we already have existing rulesets so we don't need to do this)
-set interfaces ethernet eth0 firewall in name 'WAN-IN'
+set interfaces ethernet eth0 firewall in name '[RULE NAME]'
 commit
 ```
 - List of ports to open (I think):
