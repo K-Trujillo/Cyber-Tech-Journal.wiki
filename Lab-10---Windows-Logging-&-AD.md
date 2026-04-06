@@ -12,17 +12,17 @@ Windows Logging & AD
 - Example to use port groups
 ```
 # 1. Create the port group
-set firewall group port-group WEB-PORTS port '80'
-set firewall group port-group WEB-PORTS port '443'
-set firewall group port-group WEB-PORTS port '8080-8085'
-set firewall group port-group WEB-PORTS description 'Web server ports'
+set firewall group port-group [PORT GROUP NAME] port '80'
+set firewall group port-group [PORT GROUP NAME] port '443'
+set firewall group port-group [PORT GROUP NAME] port '8080-8085'
+set firewall group port-group [PORT GROUP NAME] description 'Web server ports'
 
 # 2. Reference the group in a firewall rule
-set firewall name WAN-IN rule 10 action 'accept'
-set firewall name WAN-IN rule 10 protocol 'tcp'
-set firewall name WAN-IN rule 10 destination group port-group 'WEB-PORTS'
+set firewall ipv4 name [RULE NAME] rule [RULE NUMBER] action 'accept'
+set firewall ipv4 name [RULE NAME] rule [RULE NUMBER] protocol 'tcp'
+set firewall ipv4 name [RULE NAME] rule [RULE NUMBER] destination group port-group 'WEB-PORTS'
 
-# 3. Apply the ruleset to an interface
+# 3. Apply the ruleset to an interface (But we already have existing rulesets so we don't need to do this)
 set interfaces ethernet eth0 firewall in name 'WAN-IN'
 commit
 ```
