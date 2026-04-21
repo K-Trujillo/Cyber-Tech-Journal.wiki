@@ -16,5 +16,6 @@
 | root | palentir | SSH | 10.0.5.25 |
 | gloin | Moria2Featon6 | SSH | 10.0.5.31 |
 | administrator | Moria2Featon6 | SSH | 10.0.5.31 |
+| gandalf | youshallnotpass | PHP | 10.0.5.28 |
 
 > *This is if the FTP server is anyonymous
