@@ -14,5 +14,7 @@
 | anonymous | anonymous@10.0.5.25 | FTP* | 10.0.5.25 |
 | peregrin.took | 1Tookie | SSH | 10.0.5.25 |
 | root | palentir | SSH | 10.0.5.25 |
+| gloin | Moria2Featon6 | SSH | 10.0.5.31 |
+| administrator | Moria2Featon6 | SSH | 10.0.5.31 |
 
 > *This is if the FTP server is anyonymous
