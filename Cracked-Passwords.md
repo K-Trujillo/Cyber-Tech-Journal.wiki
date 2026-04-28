@@ -5,7 +5,7 @@
 | frodo     | 1Brandywine | HTTP | 10.0.5.21 |
 | bilbo     | Rivendell107 | HTTP | 10.0.5.21 |
 | peregrin.took | 28Peregrin | SSH | 10.0.5.21 |
-| samwise.gamgee | Not Found | SSH | 10.0.5.21 |
+| samwise.gamgee | Mallorn79 | SSH | 10.0.5.21 |
 | frodo.baggins | Not Found | SSH | 10.0.5.21 |
 | bilbo.baggins | Not Found | SSH | 10.0.5.21 |
 | gandalf.grey | gandalfrockyou | SSH | 10.0.5.21 |
@@ -17,5 +17,6 @@
 | gloin | Moria2Featon6 | SSH | 10.0.5.31 |
 | administrator | Moria2Featon6 | SSH | 10.0.5.31 |
 | gandalf | youshallnotpass | PHP | 10.0.5.28 |
+| samwise | Mallorn79 | SSH | 10.0.5.32 |
 
 > *This is if the FTP server is anyonymous
