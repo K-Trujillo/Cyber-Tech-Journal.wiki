@@ -17,6 +17,7 @@
 | gloin | Moria2Featon6 | SSH | 10.0.5.31 |
 | administrator | Moria2Featon6 | SSH | 10.0.5.31 |
 | gandalf | youshallnotpass | PHP | 10.0.5.28 |
+| gandalf | gandalfthewhite | SSH | 10.0.5.28 |
 | samwise | Mallorn79 | SSH | 10.0.5.32 |
 
 > *This is if the FTP server is anyonymous
