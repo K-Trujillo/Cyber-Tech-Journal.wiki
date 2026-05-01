@@ -35,5 +35,8 @@ commit
 - Port reference 1: https://www.manageengine.com/products/ad-manager/blog/active-directory-firewall-ports.html
 - Port reference 2: https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements
 - Port reference 3: https://serverfault.com/questions/592579/joining-to-a-windows-domain-what-ports-are-needed
+- Stalk other people's Githubs to compare your config to; this can sometimes be helpful when stuck with VyOS
 
 ## Issues Encountered:
+
+I had an issue originally trying to figure out which port groups to add to my port group for TCP and UDP to join to a domain through VyOS. I had found out how to add in port groups, but I wasn't sure which ports were the right ones until I consulted a friend about it. Once I added the port groups in and updated the firewall, I was able to successfully add WKS01 to the domain. However, I had another issue getting RDP to work correctly. I tried adding in port 3389 for RDP in multiple places in both firewalls, but I still wasn't able to get it going. Unfortunately, I ran out of time to figure it out. However, if I was able to get the firewall rule correctly, I would be able to RDP between WKS01 and MGMT02.
