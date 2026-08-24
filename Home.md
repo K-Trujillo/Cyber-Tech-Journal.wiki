@@ -18,3 +18,20 @@
 * Security
 * Linux
 * Firewalls
+
+***
+Lab Template
+```
+# Class Lab 1-1
+## Lab Description:
+
+## Useful Commands:
+
+## Issues Encountered:
+
+## Lab Questions:
+### Things to consider
+### Reflection
+
+***
+```
