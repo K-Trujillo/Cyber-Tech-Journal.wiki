@@ -36,16 +36,20 @@ In this lab, we reset the password for a Cisco 3750 switch and a Cisco 1841 rout
 
 1841
 - Plug into electricity
-- Boot with ctrl + break to access ROMMON1
-- confreg 0x2142
-- reset
-- Enable
-- copy startup-config running-config
-- configure terminal
-- enable secret <password>
-- config-register 0x2102
-- copy running-config startup-config
-> https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749
+- Connect cable to monitor & flip router on
+- puTTY into the router, turn router off and on
+- Boot w/ ctrl + break to access ROMMON
+- Commands
+   > https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749
+   - confreg 0x2142
+   - reset
+   - 'no' to init setup
+   - enable
+   - copy startup-config running-config
+   - configure terminal
+   - enable secret <password>
+   - config-register 0x2102
+   - write memory
 
 ## Issues Encountered:
 For the switch, we encountered an issue where it did not have a password in the first place. We only found this out after we were attempting to reset the password, only to be met with the switch not recognizing some of the commands used. For the router, we had better results and were able to reset the password properly. The only issue we encountered was not having admin privileges on one of the computers to install puTTY and Telnet but those were easily fixed.
