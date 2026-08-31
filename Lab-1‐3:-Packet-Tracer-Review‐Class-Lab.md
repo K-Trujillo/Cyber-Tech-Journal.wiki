@@ -1,1 +1,8 @@
-Lab 1-3: Packet Tracer Review-Class Lab
+# Class Lab 1-3
+## Lab Description:
+
+## Useful Commands:
+
+## Issues Encountered:
+
+***
