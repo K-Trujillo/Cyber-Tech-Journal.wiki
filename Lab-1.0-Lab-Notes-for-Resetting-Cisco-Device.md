@@ -15,6 +15,26 @@ In this lab, we reset the password for a Cisco 3750 switch and a Cisco 1841 rout
 - Commands
    - Mode
    - Chgport - this checks the serial port what it is
+   - flash_init
+   - load_helper
+   - dir flash:
+   - rename flash:config.text flash:config.old
+   - boot
+   - n
+   - en
+   - copy flash:config.text system:running-config
+   - configure terminal
+   - enable secret <new_secret_password>
+   - enable password <new_enable_password>
+   - line vty 0 15
+   - password <new_vty_password>
+   - login
+   - line con 0
+   - password <new_console_password>
+   - write memory
+
+1841
+- 
 
 ## Issues Encountered:
 
