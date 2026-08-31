@@ -48,7 +48,7 @@ In this lab, we reset the password for a Cisco 3750 switch and a Cisco 1841 rout
 > https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749
 
 ## Issues Encountered:
-For the router, we encountered an issue where it did not have a password in the first place. We only found this out after we were attempting to reset the password, only to be met with the router not recognizing some of the commands used. For the switch, we had better results and were able to reset the password properly. The only issue we encountered was not having admin privileges on one of the computers to install puTTY and Telnet but those were easily fixed.
+For the switch, we encountered an issue where it did not have a password in the first place. We only found this out after we were attempting to reset the password, only to be met with the switch not recognizing some of the commands used. For the router, we had better results and were able to reset the password properly. The only issue we encountered was not having admin privileges on one of the computers to install puTTY and Telnet but those were easily fixed.
 
 Before resetting these devices, ensure that they have had passwords in the first place. If the device is an older model, the documentation for them may no longer be available. In those cases, the steps will most likely be found in forum posts such as Cisco's community forums.
 
