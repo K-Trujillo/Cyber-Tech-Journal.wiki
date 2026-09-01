@@ -4,3 +4,4 @@
 
 ### Labs
 * [Lab 1-3](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/Lab-1%E2%80%903:-Packet-Tracer-Review%E2%80%90Class-Lab)
+* Lab 1-1
