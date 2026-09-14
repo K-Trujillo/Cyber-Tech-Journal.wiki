@@ -29,8 +29,10 @@ In this lab, we'll create a small enterprise simulation from scratch.
 
 - I first created the barebones of the network by adding the multilayer switches, the dumb switches, and the endpoint devices. As well, I added a small note towards the bottom with the vlan and IP information that I could easily copy-paste in Packet Tracer.
 <img width="1164" height="904" alt="image" src="https://github.com/user-attachments/assets/a8832c65-b596-4978-9a73-03db8eb59819" />
+
 - After that, I looked into how to use the CLI to change the name of the switch.
 <img width="428" height="86" alt="image" src="https://github.com/user-attachments/assets/43fc68fa-2abb-4774-a040-99cff6a1157c" />
+
 - I proceeded to do this with all of the other multilayer switches.
 
 
