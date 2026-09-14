@@ -1,4 +1,4 @@
 # Notes
 
 # Labs
-- [[Lab 1-1 KVM and Docker Setup]]
+- [[Lab 2-1 Introduction to Terraform]]
