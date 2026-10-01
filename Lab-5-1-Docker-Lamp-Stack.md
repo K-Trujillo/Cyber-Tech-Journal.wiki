@@ -7,8 +7,6 @@ In this lab, we used Terraform to create a new Windows Server.
 - `terraform plan -var ["VARS=VAR"]`
 - `terraform apply -var ["VARS=VAR"]`
 - `terraform destroy -var ["VARS=VAR"]`
-- `virsh vncdisplay [SERVER NAME]`
-- `virsh domifaddr [SERVER NAME]`
 
 ## Screenshots:
 
