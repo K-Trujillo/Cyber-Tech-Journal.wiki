@@ -18,6 +18,10 @@ In this lab, we used Packet Tracer to create a small enterprise simulation which
 
 ## Issues Encountered:
 
+1. The first issue I encountered was that the vlans I setup could not ping between other machines in different VLANs. It turns out that the edge switches do not need to have the VLANs attached to IP addresses, and that was preventing them from pinging other machines. Once those were removed, I was able to ping correctly.
+
+1. The second issue I faced was with the DNS. I couldn't connect properly to the DNS server or setup the webpage for both DNS addresses. Even though DNS was correctly assigned by the DHCP server, machines connected to the DNS couldn't ping it or connect to it.
+
 ## Lab Questions:
 ### Things to consider
 ### Reflection
