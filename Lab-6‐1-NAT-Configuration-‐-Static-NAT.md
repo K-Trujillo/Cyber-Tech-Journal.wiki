@@ -3,6 +3,14 @@
 In this lab, we added a static NAT to an existing small network.
 
 ## Useful Commands:
+- `interface [INTERFACE NAME] [NUMBER/NUMBER]`
+- `ip address [IP ADDRESS] [SUBNET MASK]`
+- `clock rate 64000`
+- `bandwidth 64`
+- `ip route [NETWORK ADDRESS] [SUBNET MASK] [GATEWAY ADDRESS]`
+- `ip nat inside`
+- `ip nat outside`
+- `ip nat inside source static [IP ADDRESS] [NAT ADDRESS]`
 
 ## Issues Encountered:
 
