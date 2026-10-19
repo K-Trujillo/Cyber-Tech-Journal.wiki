@@ -8,8 +8,8 @@ In this lab, we added a static NAT to an existing small network.
 - `clock rate 64000`
 - `bandwidth 64`
 - `ip route [NETWORK ADDRESS] [SUBNET MASK] [GATEWAY ADDRESS]`
-- `ip nat inside`
-- `ip nat outside`
+- `ip nat inside`: Define this for the private network (usually in fast ethernet)
+- `ip nat outside`: Define this for the outside network (usually in serial)
 - `ip nat inside source static [IP ADDRESS] [NAT ADDRESS]`
 
 ## Issues Encountered:
