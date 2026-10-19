@@ -1,5 +1,6 @@
 # Class Lab 6-2
 ## Lab Description:
+In this lab, we set up PAT IP translations to allow a private addresses in a local network to access a public network.
 
 ## Useful Commands:
 - `interface [INTERFACE NAME] [NUMBER/NUMBER]`
