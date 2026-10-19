@@ -13,9 +13,11 @@ In this lab, we added a static NAT to an existing small network.
 - `ip nat inside source static [IP ADDRESS] [NAT ADDRESS]`
 
 ## Issues Encountered:
+No issues were encountered during this lab. Connectivity worked correctly between the routers and end devices.
 
 ## Lab Questions:
 ### Things to consider
+
 ### Reflection
 
 ***
