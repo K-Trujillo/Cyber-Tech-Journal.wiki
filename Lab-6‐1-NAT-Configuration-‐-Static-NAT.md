@@ -10,7 +10,9 @@ In this lab, we added a static NAT to an existing small network.
 - `ip route [NETWORK ADDRESS] [SUBNET MASK] [GATEWAY ADDRESS]`
 - `ip nat inside`: Define this for the private network (usually in fast ethernet)
 - `ip nat outside`: Define this for the outside network (usually in serial)
-- `ip nat inside source static [IP ADDRESS] [NAT ADDRESS]`
+- `ip nat inside source static [IP ADDRESS] [NAT ADDRESS]`: Sets the static rule for static NAT routing
+
+## Screenshots:
 
 ## Issues Encountered:
 No issues were encountered during this lab. Connectivity worked correctly between the routers and end devices.
