@@ -170,4 +170,4 @@
 
 * **[NET-330](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/NET-330)**
 
-* **[SEC-350](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-350)**
+* **[SYS-350](https://github.com/K-Trujillo/Cyber-Tech-Journal/wiki/SYS-350)**
