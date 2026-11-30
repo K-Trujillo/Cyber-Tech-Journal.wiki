@@ -1,6 +1,6 @@
 # Class Lab 11-1
 ## Lab Description:
-In this lab, continued from Challenge 1 and implemented the rest of the networks in the file. Then,.
+In this lab, we set up ACLs for a small network using a guided Packet Tracer file.
 
 ## Useful Commands:
 - `interface [INTERFACE NAME] [NUMBER/NUMBER]`
